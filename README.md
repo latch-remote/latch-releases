@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="logo.svg" alt="" width="72" height="72">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+    <img src="logo.svg" alt="" width="72" height="72">
+  </picture>
 </p>
 
 # Latch downloads
